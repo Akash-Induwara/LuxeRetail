@@ -1,0 +1,17 @@
+target/
+.git
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+*.md
+*.log
+*.zip
+bundle/
+deploy/
+.ebextensions/
+Dockerrun.aws.json
+.env
+.env.*
+**/*.pem
+**/*.key

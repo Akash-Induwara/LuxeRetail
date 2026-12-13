@@ -1,0 +1,13 @@
+target/
+.git/
+.idea/
+*.iml
+*.zip
+deploy/
+bundle/
+.ebextensions/
+Dockerrun.aws.json
+.env
+.env.*
+**/*.pem
+**/*.key
